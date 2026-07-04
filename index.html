@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced CSS Styling and Responsive Design</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Chatterjee</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-content">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <span class="badge">Responsive UI • Motion Design</span>
+          <h1>Craft beautifully responsive experiences for every screen.</h1>
+          <p>Blend modern layout techniques, thoughtful animation, and a clean Bootstrap-based structure to create a polished website experience.</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a class="btn btn-light btn-lg" href="#contact">Start a Project</a>
+            <a class="btn btn-outline-light btn-lg" href="#features">Explore Features</a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="hero-card">
+            <h3>Why this design works</h3>
+            <p>Flexible grids, smooth motion, and accessible content all adapt naturally from mobile to desktop.</p>
+            <ul class="list-unstyled mt-3">
+              <li>✓ Fast-loading layout</li>
+              <li>✓ Elegant hover interactions</li>
+              <li>✓ Mobile-first responsiveness</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="features" class="py-5">
+      <div class="container">
+        <div class="section-heading text-center">
+          <h2>Built with modern web styling</h2>
+          <p>Clear sections, layered visuals, and smooth transitions make the page feel polished and interactive.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="feature-card">
+              <div class="icon-badge">✦</div>
+              <h3>Flexible Grid</h3>
+              <p>Bootstrap columns keep content balanced and responsive across different viewports.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="feature-card">
+              <div class="icon-badge">⚡</div>
+              <h3>Motion Effects</h3>
+              <p>Subtle hover animations and gentle fades add depth without overwhelming the content.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="feature-card">
+              <div class="icon-badge">⬢</div>
+              <h3>Clear Structure</h3>
+              <p>Logical sections guide the user naturally from the hero area to the closing call to action.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase py-5">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <h2>Designed for modern experiences</h2>
+            <p>Each section is created to feel crisp on a phone, tablet, or desktop while preserving a strong visual identity.</p>
+            <div class="stats-grid">
+              <div class="stat-item">
+                <h3>3+</h3>
+                <p>Section layouts</p>
+              </div>
+              <div class="stat-item">
+                <h3>100%</h3>
+                <p>Responsive flow</p>
+              </div>
+              <div class="stat-item">
+                <h3>4x</h3>
+                <p>Enhanced visuals</p>
+              </div>
+              <div class="stat-item">
+                <h3>24/7</h3>
+                <p>Modern feel</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="preview-panel">
+              <h3>Quick highlights</h3>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item">Responsive navigation with Bootstrap</li>
+                <li class="list-group-item">Animated cards and buttons</li>
+                <li class="list-group-item">Readable content with strong spacing</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="py-5">
+      <div class="container">
+        <div class="section-heading text-center">
+          <h2>Services that scale with your ideas</h2>
+          <p>From landing pages to polished product storytelling, the structure supports different content needs.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="service-card">
+              <h3>UI Concepting</h3>
+              <p>Create clear visual systems that feel premium and easy to navigate.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="service-card">
+              <h3>Responsive Layouts</h3>
+              <p>Ensure consistent presentation across mobile, tablet, and desktop experiences.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="service-card">
+              <h3>Motion Polish</h3>
+              <p>Introduce gentle transitions that make the page feel alive and modern.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="py-5">
+      <div class="container">
+        <div class="section-heading text-center">
+          <h2>What makes it stand out</h2>
+          <p>Focus on clarity, rhythm, and usability while keeping the experience visually engaging.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <article class="testimonial-card">
+              <p>“The layout feels balanced and polished, with just the right amount of motion.”</p>
+              <strong>— Design Student</strong>
+            </article>
+          </div>
+          <div class="col-md-6">
+            <article class="testimonial-card">
+              <p>“It adapts beautifully, and the hierarchy makes everything easy to follow.”</p>
+              <strong>— Frontend Learner</strong>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-5">
+      <div class="container">
+        <div class="contact-card">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-7">
+              <h2>Let’s build something memorable</h2>
+              <p>Use this layout as a strong foundation for a modern portfolio, product page, or personal project.</p>
+            </div>
+            <div class="col-lg-5">
+              <form class="contact-form">
+                <div class="mb-3">
+                  <input type="text" class="form-control" placeholder="Your name">
+                </div>
+                <div class="mb-3">
+                  <input type="email" class="form-control" placeholder="Email address">
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-0">© <span id="year"></span> Chatterjee. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
